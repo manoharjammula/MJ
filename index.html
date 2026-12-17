@@ -999,16 +999,6 @@
 </div>
 </div>
 
-<div class="hero-slide" style="background: linear-gradient(120deg, #0e5f5a 0%, #13807a 100%);">
-<span class="material-symbols-outlined hero-slide-icon">groups</span>
-<div class="relative z-[1] max-w-xl">
-<p class="font-body-sm text-body-sm text-white/80 uppercase tracking-wide mb-2">Organizing &amp; Hosting</p>
-<h2 class="font-headline-lg text-headline-lg text-white mb-3">National Symposium 2026</h2>
-<p class="font-body-md text-body-md text-white/90 mb-5 leading-relaxed">Multiphase Flow Modeling, Microfluidics, CFD, Advanced Materials &amp; AI-Driven Simulation — Dec 3–4, 2026, IIT Dharwad.</p>
-<a class="inline-block bg-white text-[#e21c21] px-5 py-2 font-['Oswald'] uppercase tracking-wider text-[14px] hover:bg-white/90 transition-colors" href="https://mfmiitdh.github.io/MFMAI/" target="_blank" rel="noopener">Get in Touch</a>
-</div>
-</div>
-
 <div class="hero-slide" style="background: linear-gradient(120deg, #1a1a1a 0%, #0e5f5a 100%);">
 <span class="material-symbols-outlined hero-slide-icon">memory</span>
 <div class="relative z-[1] max-w-xl">
@@ -1025,7 +1015,6 @@
 <div class="hero-dots">
 <div class="hero-dot active-dot" onclick="heroGoTo(0)"></div>
 <div class="hero-dot" onclick="heroGoTo(1)"></div>
-<div class="hero-dot" onclick="heroGoTo(2)"></div>
 </div>
 </div>
 
@@ -1070,15 +1059,6 @@ I am a doctoral researcher at the <a class="text-secondary hover:text-[#e21c21] 
 </div>
 </div>
 
-<!-- EDIT: Announcement strip (the reference site's red "we're recruiting" banner) -->
-<div class="lab-banner shadow mb-10 px-6 py-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
-<p class="font-['Oswald'] text-[18px] md:text-[20px] uppercase tracking-wide flex items-center gap-3">
-<span class="material-symbols-outlined">campaign</span>
-National Symposium 2026 — Dec 3–4, IIT Dharwad
-</p>
-<a class="inline-block bg-white text-[#e21c21] px-5 py-2 font-['Oswald'] uppercase tracking-wider text-[14px] hover:bg-white/90 transition-colors self-start md:self-auto" href="https://mfmiitdh.github.io/MFMAI/" target="_blank" rel="noopener">Get in Touch</a>
-</div>
-
 <!-- Three columns: News | Research Highlights | Journey -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
@@ -1091,6 +1071,8 @@ National Symposium 2026 — Dec 3–4, IIT Dharwad
 <h3 class="section-title font-headline-md text-headline-md text-primary mb-5">Latest News</h3>
 <div class="news-ticker" id="newsTicker">
 <ul class="news-list font-body-sm text-body-sm text-on-surface-variant">
+<li><span class="news-date">12/2026</span><span class="news-text">Attended GLS-17 (17th Intl. Conference on Gas-Liquid and Gas-Liquid-Solid Reactor Engineering), Goa.</span></li>
+<li><span class="news-date">12/2026</span><span class="news-text">Co-organized the National Symposium 2026 on Multiphase Flow, Microfluidics, CFD &amp; AI-Driven Simulation, IIT Dharwad.</span></li>
 <li><span class="news-date">05/2026</span><span class="news-text">Presented at Microfluidic Horizons 2026 (MH 2026), Padua, Italy.</span></li>
 <li><span class="news-date">04/2026</span><span class="news-text">Book chapter published in <em>Microfluidic Devices: Advances in Research and Applications</em> (Nova Science Publishers).</span></li>
 <li><span class="news-date">04/2026</span><span class="news-text">Secured 1st runner-up in the ANSYS Student Hackathon at IIT Dharwad.</span></li>
@@ -1107,11 +1089,6 @@ National Symposium 2026 — Dec 3–4, IIT Dharwad
 </div>
 <button class="mt-4 text-secondary hover:text-[#e21c21] font-['Oswald'] uppercase tracking-wider text-[14px] flex items-center gap-1" onclick="showPage('gallery')">See gallery <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
 
-<!-- EDIT: Upcoming -->
-<h3 class="section-title font-headline-md text-headline-md text-primary mt-8 mb-5">Upcoming</h3>
-<ul class="flex flex-col gap-3 font-body-sm text-body-sm text-on-surface-variant">
-<li><span class="news-date">12/2026</span> — National Symposium 2026 (organizing), Dec 3–4, IIT Dharwad. <a class="text-secondary hover:text-[#e21c21] font-bold underline" href="https://mfmiitdh.github.io/MFMAI/" target="_blank" rel="noopener">Details</a></li>
-</ul>
 </div>
 
 <!-- EDIT: Research Highlights -->
@@ -1242,6 +1219,17 @@ National Symposium 2026 — Dec 3–4, IIT Dharwad
 <img src="https://drive.google.com/thumbnail?id=1GP8tFUXo2aJMDqxPjbk46NJjMBTFWM3H&sz=w1000" data-full="https://drive.google.com/thumbnail?id=1GP8tFUXo2aJMDqxPjbk46NJjMBTFWM3H&sz=w1000" alt="Parametric CFD data feeding response-surface and PINN models that predict droplet and process performance" loading="lazy" onclick="openLightbox(this)"/>
 </div>
 <p class="font-body-sm text-body-sm text-on-surface-variant">Response-surface and physics-informed neural network (PINN) models built on parametric CFD datasets to predict droplet size, shell thickness, formation frequency, mixing efficiency, conversion, and mass transfer.</p>
+</div>
+
+<!-- EDIT: Stirred-vessel card — image is a local file (stirred_vessel/ folder next to index.html);
+     upload it to Google Drive and swap in the thumbnail link if you prefer. -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-6 card-hover-effect">
+<span class="material-symbols-outlined text-primary text-[32px] mb-3 block">autorenew</span>
+<h3 class="font-body-md text-body-md font-bold text-on-surface mb-3">Turbulent Mixing in Stirred Vessels</h3>
+<div class="research-media mb-3">
+<img src="stirred_vessel/sv_vessel_render.jpg" data-full="stirred_vessel/sv_vessel_render.jpg" alt="Unbaffled stirred vessel with a 3-blade pitched-blade turbine, two top feeds and a side outlet" loading="lazy" onclick="openLightbox(this)"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">RANS (k-ω SST) simulation of an unbaffled pitched-blade stirred tank (Re ≈ 2×10⁵) in ANSYS Fluent and OpenFOAM, on a scripted geometry and mesh: MRF and sliding-mesh impeller modelling, blade-passing frequency from probe spectra, and the residence-time and mixing-time behaviour of a continuous dye-mixing CSTR.</p>
 </div>
 
 </div>
@@ -1449,6 +1437,28 @@ National Symposium 2026 — Dec 3–4, IIT Dharwad
 </div>
 <figcaption class="p-4 font-body-sm text-body-sm text-on-surface-variant">Droplet generation and mixing within droplet using a T-junction microchannel</figcaption>
 </figure>
+<!-- EDIT: stirred-vessel images are local files in stirred_vessel/ (swap to Drive thumbnail links if preferred) -->
+<figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
+<div class="gallery-img-wrap">
+<img class="gallery-img w-full" alt="Surface mesh of the pitched-blade turbine impeller" src="stirred_vessel/sv_impeller_mesh.jpg" data-full="stirred_vessel/sv_impeller_mesh.jpg" loading="lazy" onclick="openLightbox(this)"/>
+<div class="img-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
+</div>
+<figcaption class="p-4 font-body-sm text-body-sm text-on-surface-variant">Scripted mesh of a 3-blade pitched-blade turbine for stirred-vessel CFD</figcaption>
+</figure>
+<figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
+<div class="gallery-img-wrap">
+<img class="gallery-img w-full" alt="Outlet dye concentration of the continuous stirred vessel compared with the ideal CSTR step response" src="stirred_vessel/sv_dye_response.jpg" data-full="stirred_vessel/sv_dye_response.jpg" loading="lazy" onclick="openLightbox(this)"/>
+<div class="img-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
+</div>
+<figcaption class="p-4 font-body-sm text-body-sm text-on-surface-variant">Dye step response of a continuous stirred vessel against the ideal CSTR</figcaption>
+</figure>
+<figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
+<div class="gallery-img-wrap">
+<img class="gallery-img w-full" alt="Coefficient of variation of dye concentration in the vessel versus time, giving the mixing time" src="stirred_vessel/sv_mixing_time.jpg" data-full="stirred_vessel/sv_mixing_time.jpg" loading="lazy" onclick="openLightbox(this)"/>
+<div class="img-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
+</div>
+<figcaption class="p-4 font-body-sm text-body-sm text-on-surface-variant">Mixing time of the stirred vessel from the decay of the concentration CoV</figcaption>
+</figure>
 </div>
 </div>
 
@@ -1465,7 +1475,9 @@ National Symposium 2026 — Dec 3–4, IIT Dharwad
 <div class="mb-6">
 <figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
 <div class="conf-slider page-turn" data-autoplay="6000" style="aspect-ratio: 16 / 9;">
-<img class="conf-slide active-slide" alt="Group photo during the celebrations in the Department of Chemical Engineering, IIT Dharwad" src="https://drive.google.com/thumbnail?id=1b5PmmkFfsJVybtTjxzTrkPFnJRjrLcLV&sz=w1600" data-full="https://drive.google.com/thumbnail?id=1b5PmmkFfsJVybtTjxzTrkPFnJRjrLcLV&sz=w2000" onclick="openLightbox(this)"/>
+<img class="conf-slide active-slide" alt="National Symposium 2026 organizing team, IIT Dharwad" src="https://drive.google.com/thumbnail?id=1UKdnEh1V3gSAbZDIaY5dU3fAzCj6qIhc&sz=w1600" data-full="https://drive.google.com/thumbnail?id=1UKdnEh1V3gSAbZDIaY5dU3fAzCj6qIhc&sz=w2000" onclick="openLightbox(this)"/>
+<img class="conf-slide" style="object-position: center 75%;" alt="National Symposium 2026 organizing team on the IIT Dharwad campus" src="https://drive.google.com/thumbnail?id=12o1SbBST9nbDO-rFW0RYrf-I-jXWF291&sz=w1600" data-full="https://drive.google.com/thumbnail?id=12o1SbBST9nbDO-rFW0RYrf-I-jXWF291&sz=w2000" onclick="openLightbox(this)"/>
+<img class="conf-slide" alt="Group photo during the celebrations in the Department of Chemical Engineering, IIT Dharwad" src="https://drive.google.com/thumbnail?id=1b5PmmkFfsJVybtTjxzTrkPFnJRjrLcLV&sz=w1600" data-full="https://drive.google.com/thumbnail?id=1b5PmmkFfsJVybtTjxzTrkPFnJRjrLcLV&sz=w2000" onclick="openLightbox(this)"/>
 <img class="conf-slide" style="object-position: center 75%;" alt="Department celebrations group photo, IIT Dharwad (2)" src="https://drive.google.com/thumbnail?id=1Ep7xT5bUeTxehU7yGpXe9yYR2PKBei7e&sz=w1600" data-full="https://drive.google.com/thumbnail?id=1Ep7xT5bUeTxehU7yGpXe9yYR2PKBei7e&sz=w2000" onclick="openLightbox(this)"/>
 <img class="conf-slide" style="object-position: center 55%;" alt="Department celebrations group photo, IIT Dharwad (3)" src="https://drive.google.com/thumbnail?id=1FLk0oEQVpQMy3csROWeRtmkke0cxRlKL&sz=w1600" data-full="https://drive.google.com/thumbnail?id=1FLk0oEQVpQMy3csROWeRtmkke0cxRlKL&sz=w2000" onclick="openLightbox(this)"/>
 <div class="conf-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
@@ -1475,17 +1487,50 @@ National Symposium 2026 — Dec 3–4, IIT Dharwad
 <span class="conf-dot active-dot" onclick="confGoTo(this,0)"></span>
 <span class="conf-dot" onclick="confGoTo(this,1)"></span>
 <span class="conf-dot" onclick="confGoTo(this,2)"></span>
+<span class="conf-dot" onclick="confGoTo(this,3)"></span>
+<span class="conf-dot" onclick="confGoTo(this,4)"></span>
 </div>
 </div>
 <figcaption class="p-4">
-<p class="font-body-sm text-body-sm font-bold text-on-surface">Department Celebrations</p>
-<p class="font-body-sm text-body-sm text-on-surface-variant">During the celebrations in the Department of Chemical Engineering, IIT Dharwad.</p>
+<p class="font-body-sm text-body-sm font-bold text-on-surface">Symposium Team &amp; Department Celebrations</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">With the National Symposium 2026 organizing team, and during the celebrations in the Department of Chemical Engineering, IIT Dharwad.</p>
 </figcaption>
 </figure>
 </div>
 
 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
 
+<!-- newest first -->
+<figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
+<div class="gallery-img-wrap">
+<img class="gallery-img w-full" style="object-position: center 75%;" alt="MFM group with Prof. Mikio Sakai at GLS-17, Goa" src="https://drive.google.com/thumbnail?id=1FCLcQo9AcbRymtC0lwOlP6eUxNYYWx0h&sz=w1000" data-full="https://drive.google.com/thumbnail?id=1FCLcQo9AcbRymtC0lwOlP6eUxNYYWx0h&sz=w2000" loading="lazy" onclick="openLightbox(this)"/>
+<div class="img-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
+</div>
+<figcaption class="p-4">
+<p class="font-body-sm text-body-sm font-bold text-on-surface">With Prof. Mikio Sakai</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">MFM group with Prof. Mikio SAKAI, UTokyo, at the GLS-17 conference.</p>
+</figcaption>
+</figure>
+<figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
+<div class="gallery-img-wrap">
+<img class="gallery-img w-full" style="object-position: center 70%;" alt="MFM group at the GLS-17 conference, Goa" src="https://drive.google.com/thumbnail?id=1i679gpgcKloKiEdZb1xikwS4YktSFTFV&sz=w1000" data-full="https://drive.google.com/thumbnail?id=1i679gpgcKloKiEdZb1xikwS4YktSFTFV&sz=w2000" loading="lazy" onclick="openLightbox(this)"/>
+<div class="img-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
+</div>
+<figcaption class="p-4">
+<p class="font-body-sm text-body-sm font-bold text-on-surface">MFM Group at GLS-17</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">MFM group at the GLS-17 conference held at Goa, India.</p>
+</figcaption>
+</figure>
+<figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
+<div class="gallery-img-wrap">
+<img class="gallery-img w-full" alt="With Prof. Arnab Atta during the MFM-AI 2026 Symposium, IIT Dharwad" src="https://drive.google.com/thumbnail?id=1fA2OTNf_sBlXVNmHYmfMGr3xM23j9UU_&sz=w1000" data-full="https://drive.google.com/thumbnail?id=1fA2OTNf_sBlXVNmHYmfMGr3xM23j9UU_&sz=w2000" loading="lazy" onclick="openLightbox(this)"/>
+<div class="img-zoom-icon"><span class="material-symbols-outlined">visibility</span></div>
+</div>
+<figcaption class="p-4">
+<p class="font-body-sm text-body-sm font-bold text-on-surface">With Prof. Arnab Atta</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">With Prof. Arnab Atta, IIT Kharagpur, during the Symposium MFM-AI 2026 at IIT Dharwad.</p>
+</figcaption>
+</figure>
 <figure class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden card-hover-effect">
 <div class="gallery-img-wrap">
 <img class="gallery-img w-full" alt="Prof. Rabibrata Mukherjee visiting the MFM Laboratory" src="https://drive.google.com/thumbnail?id=1PpVu52fxe0HHpaqAVgtedlLX_55kr2LT&sz=w1000" data-full="https://drive.google.com/thumbnail?id=1PpVu52fxe0HHpaqAVgtedlLX_55kr2LT&sz=w2000" loading="lazy" onclick="openLightbox(this)"/>
